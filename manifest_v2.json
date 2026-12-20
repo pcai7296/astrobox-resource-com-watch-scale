@@ -65,7 +65,6 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "recommended": [
         {
