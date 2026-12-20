@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "com.watch.scale",
+    "id": "com.honghu.scale",
     "restype": "quick_app",
     "name": "腕上量表",
     "description": "**腕上量表**是一款面向小米 Vela 穿戴设备的离线自评量表应用，用手表就能完成答题、查看结果与收藏记录。\n\n- 支持李克特连续分、单选、多选、迫选、排序等多种作答方式\n- 内置多套示例量表，覆盖人格画像、四象限、类型偏好等场景\n- 答题一屏一题，结果以分数条、类型徽标和文字说明展示\n- 数据保存在本机，无需联网即可使用，无广告\n- 搭配 AstroBox 插件，可在电脑端用 AI 生成或编辑量表，并通过蓝牙同步到手表\n- 支持导入自定义量表，扩展更多测评内容\n\n量表结果仅用于自我了解与娱乐参考，不构成诊断、医疗建议或专业评估。\n作者：睡不着的鸿鹄 QQ交流群：1077276609",
@@ -29,42 +29,50 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     },
     "xmb10nfc": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     },
     "xmb10p": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     },
     "xmb11": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     },
     "xmb11nfc": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     },
     "xmb9": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     },
     "xmb9p": {
-      "version": "0.2.12",
-      "file_name": "downloads/com.watch.scale.release.0.2.12.rpk",
-      "versionCode": 23
+      "version": "0.2.13",
+      "file_name": "downloads/com.honghu.scale.release.0.2.13.rpk",
+      "versionCode": 24
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "腕上量表导入器"
+        }
+      ]
+    }
   }
 }
